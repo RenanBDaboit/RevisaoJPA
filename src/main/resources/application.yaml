@@ -1,0 +1,20 @@
+server:
+  port: 8383
+
+spring:
+  application:
+    name: revisao
+
+  datasource:
+    url: jdbc:mysql://localhost:3309/revisaoDB
+    username: review
+    password: 123@Mudar
+    driver-class-name: com.mysql.cj.jdbc.Driver
+
+  jpa:
+    hibernate:
+      ddl-auto: validate
+    show-sql: true
+    properties:
+      hibernate:
+        format_sql: true
